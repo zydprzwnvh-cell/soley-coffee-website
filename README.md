@@ -34,12 +34,12 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-## Deploying
+## Hosting
 
-The site is published with **Cloudflare Pages**, connected to this GitHub repository. Every push to `main` goes live automatically.
-
-- Build command: none
-- Output directory: `/` (the repository root is the website)
+- **Source code:** GitHub — <https://github.com/zydprzwnvh-cell/soley-coffee-website> (branch `main`; the repository root is this folder, minus `Previews/`).
+- **Live site:** **<https://soley-coffee-website.pages.dev>** — published with Cloudflare Pages (project `soley-coffee-website`).
+- **How it publishes:** direct upload of the tracked files with Wrangler (`wrangler pages deploy`), no build step. Pushing to GitHub alone does not deploy yet — the project is not linked to GitHub inside Cloudflare, so publishing an update is a manual upload step.
+- **Orders are simulated** and nothing is stored on a server (see above).
 
 ## Credits
 
