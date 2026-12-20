@@ -1,0 +1,49 @@
+# Soley Coffee Roasters — website
+
+A one-page ordering site for **Soley Coffee Roasters**, a fictional small-batch roastery in Moka, Mauritius.
+"Roasted at first light." Dark-roast editorial design: deep warm shadows, cream paper, chilli-orange action buttons, a hero film of a real coffee pour.
+
+No build step, no framework, no dependencies: plain HTML, CSS and JavaScript. Open `index.html` in any browser.
+
+## What's inside
+
+| File | What it does |
+|---|---|
+| `index.html` | The page: hero, menu, roast days, story, Soley Club, footer, cart drawer, checkout and confirmation |
+| `styles.css` | All styling — palette, type, layout, animation, phone/tablet breakpoints |
+| `app.js` | Cart (saved in the browser), roast clock, menu filters, checkout validation, order confirmation |
+| `assets/video/` | The graded hero pour film (`soley-pour-1080.mp4`, `soley-pour-720.mp4`) and its poster frame |
+| `assets/img/` | Six graded photographs |
+| `assets/fonts/` | Gloock and Cormorant Garamond (SIL Open Font License, licence files included) |
+| `assets/favicon.svg` | The "First Light" sun-and-horizon mark |
+| `Previews/` | Screenshots of the finished site (desktop and phone) — not part of the live site |
+
+## How ordering works
+
+- Roast days are **Monday and Thursday at 6 am**. Order by **6 pm the night before**; delivery is the next morning (Tuesday or Friday).
+- Delivery is **free over Rs 1,500**, otherwise **Rs 120**. Pickup at the roastery in Moka is free.
+- The roast clock and countdown on the page are live — they always point at the next available roast.
+- **Orders are simulated in the browser.** Nothing is sent anywhere and no payment is taken. Taking real orders would mean connecting a payment provider (Juice / MCB) and a delivery or email service.
+
+## Run it locally
+
+Just open `index.html` in a browser. Or serve the folder:
+
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Deploying
+
+The site is published with **Cloudflare Pages**, connected to this GitHub repository. Every push to `main` goes live automatically.
+
+- Build command: none
+- Output directory: `/` (the repository root is the website)
+
+## Credits
+
+- **Fonts:** Gloock (Duarte Ferrari) and Cormorant Garamond (Christian Thalmann) — SIL Open Font License 1.1.
+- **Hero film:** Mixkit — "Cup being filled with coffee in a coffee machine" (clip 41865), Mixkit Free License. Colour-graded for this project.
+- **Photographs:** FoodiesFeed (CC0) and Burst by Shopify (free licence), colour-graded for this project.
+- **Copy, prices, address and contact details** are invented for a concept brand. `hello@soley.mu`, `soley.mu` and `@soleycoffee` are placeholders, not registered services.

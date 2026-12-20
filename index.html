@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soley Coffee Roasters — Roasted at first light. | Order online</title>
+<meta name="description" content="Small-batch coffee roasted Monday and Thursday in Moka, Mauritius. Order by 6 pm and it’s at your door the next morning. Free island-wide delivery over Rs 1,500.">
+<meta name="theme-color" content="#14100E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the coffee</a>
+
+<!-- ═══════════════ HEADER ═══════════════ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Soley Coffee Roasters — back to top">
+      <svg class="mark" viewBox="0 0 72 46" aria-hidden="true">
+        <line x1="6" y1="34" x2="66" y2="34" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M26.5 34a9.5 9.5 0 0 1 19 0Z" fill="var(--sun,#DDA13F)"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-word">Soley</span>
+        <span class="brand-sub">Coffee Roasters</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#menu">Coffee</a>
+      <a href="#roastdays">Roast days</a>
+      <a href="#story">Our story</a>
+      <a href="#club">Soley Club</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="Open cart, 0 items" aria-haspopup="dialog" aria-controls="cartDrawer">
+      Cart<span aria-hidden="true">·</span><b id="cartCount">0</b>
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero" id="top" aria-label="Roasted at first light">
+  <div class="hero-media" aria-hidden="true">
+    <video class="hero-video" id="heroVideo" muted loop playsinline autoplay preload="auto"
+           poster="assets/video/soley-pour-poster.jpg" tabindex="-1">
+      <source src="assets/video/soley-pour-1080.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="hero-grain" aria-hidden="true"></div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-top">
+      <span class="lbl">Small-batch roastery · Moka, Mauritius</span>
+      <button class="hero-chip" id="heroChip" type="button" title="See the roast days">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span id="heroChipText">Next roast · Monday, 6 am</span>
+      </button>
+    </div>
+
+    <div class="hero-main">
+      <h1>Roasted at <em>first light.</em></h1>
+      <p class="hero-lead">Small-batch coffee, roasted Monday and Thursday in Moka and at your door the next day. No fuss, no jargon. Just good coffee.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#menu">Order this week’s coffee <span class="arw" aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost" href="#story">Our story</a>
+      </div>
+    </div>
+
+    <div class="hero-foot">
+      <span>Free island-wide delivery over Rs 1,500</span>
+      <span class="hero-foot-mid">Plate 01 — The pour, 5:52 am · 20°14′S 57°30′E</span>
+      <span class="hero-vid-ctrl"><button type="button" id="videoToggle">Pause film</button></span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ TICKER ═══════════════ -->
+<div class="ticker" aria-label="Roasted Monday and Thursday. Order by 6 pm the night before. At your door the next morning. Free island-wide delivery over Rs 1,500.">
+  <div class="ticker-track" aria-hidden="true">
+    <div class="ticker-group">
+      <span class="ticker-item">Roasted Monday &amp; Thursday</span>
+      <span class="ticker-item">Order by 6 pm the night before</span>
+      <span class="ticker-item">At your door the next morning</span>
+      <span class="ticker-item">Free island-wide delivery over Rs 1,500</span>
+      <span class="ticker-item">Small-batch · Moka, Mauritius</span>
+    </div>
+    <div class="ticker-group">
+      <span class="ticker-item">Roasted Monday &amp; Thursday</span>
+      <span class="ticker-item">Order by 6 pm the night before</span>
+      <span class="ticker-item">At your door the next morning</span>
+      <span class="ticker-item">Free island-wide delivery over Rs 1,500</span>
+      <span class="ticker-item">Small-batch · Moka, Mauritius</span>
+    </div>
+  </div>
+</div>
+
+<main>
+<!-- ═══════════════ MENU / ORDER ═══════════════ -->
+<section class="section menu" id="menu">
+  <div class="wrap">
+    <div class="menu-top">
+      <div class="reveal">
+        <span class="lbl sec-label">01 — Order online</span>
+        <h2 class="sec-title">This week’s coffee.</h2>
+        <p>Roasted Monday and Thursday. Order by 6 pm the night before and we’ll roast it at first light.</p>
+      </div>
+      <aside class="clock-card reveal" style="--d:120ms" aria-label="Roast schedule">
+        <div class="clock-grid">
+          <div class="clock-cell">
+            <span class="lbl">Next roast</span>
+            <div class="clock-val js-roast">Monday, 6 am</div>
+          </div>
+          <div class="clock-cell">
+            <span class="lbl">Order by</span>
+            <div class="clock-val js-cutoff">Sunday, 6 pm</div>
+          </div>
+        </div>
+        <div class="clock-foot">
+          <span class="lbl">Closes in</span>
+          <span class="clock-count js-countdown" aria-live="off">—</span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="filters reveal">
+      <div class="pill-row" role="group" aria-label="Filter the menu">
+        <button class="pill is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="pill" type="button" data-filter="beans" aria-pressed="false">Beans</button>
+        <button class="pill" type="button" data-filter="set" aria-pressed="false">Sets</button>
+        <button class="pill" type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
+      </div>
+      <span class="filters-note">Prices in Mauritian rupees</span>
+    </div>
+
+    <!-- Beans -->
+    <div class="group" data-group="beans" id="groupBeans">
+      <div class="product-grid">
+
+        <article class="p-card reveal" data-product="first-light">
+          <div class="p-media">
+            <span class="badge">Bestseller</span>
+            <img class="pos-first" src="assets/img/beans-first-light.jpg" alt="A roasted coffee bean in close-up, resting on a bed of beans" loading="lazy" width="760" height="817">
+          </div>
+          <div class="p-body">
+            <span class="p-kicker">Nº 01 — House blend</span>
+            <h3>First Light Blend</h3>
+            <p class="p-note">Dark chocolate, toasted almond. Built for milk.</p>
+            <div class="p-foot">
+              <div>
+                <span class="p-price">Rs 620</span>
+                <span class="p-meta">250 g · beans or ground</span>
+              </div>
+              <button class="btn btn-primary btn-sm add-btn" type="button" data-add="first-light" aria-label="Add First Light Blend, Rs 620, to cart">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card reveal" style="--d:110ms" data-product="lagon">
+          <div class="p-media">
+            <span class="badge">Single origin</span>
+            <img class="pos-lagon" src="assets/img/beans-lagon.jpg" alt="Crema on a cup of coffee seen from above, scattered roasted beans on a dark ground" loading="lazy" width="760" height="1564">
+          </div>
+          <div class="p-body">
+            <span class="p-kicker">Nº 02 — Single origin</span>
+            <h3>Lagon Single Origin</h3>
+            <p class="p-note">Bright citrus, clean finish. Best black.</p>
+            <div class="p-foot">
+              <div>
+                <span class="p-price">Rs 720</span>
+                <span class="p-meta">250 g · beans or ground</span>
+              </div>
+              <button class="btn btn-primary btn-sm add-btn" type="button" data-add="lagon" aria-label="Add Lagon Single Origin, Rs 720, to cart">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card reveal" style="--d:220ms" data-product="moka-espresso">
+          <div class="p-media">
+            <span class="badge">New roast</span>
+            <img class="pos-moka" src="assets/img/beans-moka-espresso.jpg" alt="Espresso being pulled into a clear glass from a portafilter" loading="lazy" width="722" height="1280">
+          </div>
+          <div class="p-body">
+            <span class="p-kicker">Nº 03 — Espresso</span>
+            <h3>Moka Espresso</h3>
+            <p class="p-note">Syrupy and sweet. For the stove-top pot.</p>
+            <div class="p-foot">
+              <div>
+                <span class="p-price">Rs 680</span>
+                <span class="p-meta">250 g · beans or ground</span>
+              </div>
+              <button class="btn btn-primary btn-sm add-btn" type="button" data-add="moka-espresso" aria-label="Add Moka Espresso, Rs 680, to cart">Add</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Discovery set -->
+    <div class="group" data-group="set" id="groupSet">
+      <div class="set-panel reveal">
+        <div class="set-left">
+          <span class="lbl">Set · 3 bags</span>
+          <h3>Discovery Set</h3>
+          <p>Three 150 g bags — First Light, Lagon and Moka. The easiest way to find your morning.</p>
+        </div>
+        <div class="set-right">
+          <span class="set-price">Rs 990</span>
+          <span class="set-meta">3 × 150 g · save Rs 240</span>
+          <button class="btn btn-primary btn-sm add-btn" type="button" data-add="discovery-set" aria-label="Add Discovery Set, Rs 990, to cart">Add set</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drinks -->
+    <div class="group" data-group="drinks" id="groupDrinks">
+      <div class="drinks-block">
+        <div class="drinks-head">
+          <span class="lbl">Drinks — made to order</span>
+          <p>Oat, almond or lactose-free milk? Just ask.</p>
+        </div>
+        <div class="drinks-cols">
+          <div class="drink-col">
+            <div class="drink">
+              <div class="drink-info"><div class="drink-name">Espresso</div><div class="drink-desc">Double shot, thick crema.</div></div>
+              <span class="drink-price">Rs 120</span>
+              <button class="btn-add add-btn" type="button" data-add="espresso" aria-label="Add Espresso, Rs 120, to cart">Add</button>
+            </div>
+            <div class="drink">
+              <div class="drink-info"><div class="drink-name">Long black</div><div class="drink-desc">Two shots, hot water. Clean and quick.</div></div>
+              <span class="drink-price">Rs 140</span>
+              <button class="btn-add add-btn" type="button" data-add="long-black" aria-label="Add Long black, Rs 140, to cart">Add</button>
+            </div>
+            <div class="drink">
+              <div class="drink-info"><div class="drink-name">Flat white</div><div class="drink-desc">Silky milk, no foam mountain.</div></div>
+              <span class="drink-price">Rs 170</span>
+              <button class="btn-add add-btn" type="button" data-add="flat-white" aria-label="Add Flat white, Rs 170, to cart">Add</button>
+            </div>
+            <div class="drink">
+              <div class="drink-info"><div class="drink-name">Soley Latte</div><div class="drink-desc">House latte with honey and a pinch of cinnamon.</div></div>
+              <span class="drink-price">Rs 190</span>
+              <button class="btn-add add-btn" type="button" data-add="soley-latte" aria-label="Add Soley Latte, Rs 190, to cart">Add</button>
+            </div>
+          </div>
+          <div class="drink-col">
+            <div class="drink">
+              <div class="drink-info"><div class="drink-name">Piman Mocha</div><div class="drink-desc">Dark chocolate, a little chilli heat.</div></div>
+              <span class="drink-price">Rs 210</span>
+              <button class="btn-add add-btn" type="button" data-add="piman-mocha" aria-label="Add Piman Mocha, Rs 210, to cart">Add</button>
+            </div>
+            <div class="drink">
+              <div class="drink-info"><div class="drink-name">Soley Iced</div><div class="drink-desc">Cold espresso over ice, a twist of orange.</div></div>
+              <span class="drink-price">Rs 190</span>
+              <button class="btn-add add-btn" type="button" data-add="soley-iced" aria-label="Add Soley Iced, Rs 190, to cart">Add</button>
+            </div>
+            <div class="drink">
+              <div class="drink-info"><div class="drink-name">Cold Brew</div><div class="drink-desc">Steeped 16 hours. Smooth and low in acid.</div></div>
+              <span class="drink-price">Rs 180</span>
+              <button class="btn-add add-btn" type="button" data-add="cold-brew" aria-label="Add Cold Brew, Rs 180, to cart">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ HOW IT WORKS ═══════════════ -->
+<section class="section how" id="roastdays">
+  <div class="wrap how-grid">
+    <figure class="how-fig reveal">
+      <img src="assets/img/steps-black-cup.jpg" alt="A black coffee in a white cup on a dark wooden table, ready for the morning" loading="lazy" width="900" height="1552">
+      <figcaption class="fig-cap">Plate 07 — Black, at the bar</figcaption>
+    </figure>
+
+    <div class="how-copy">
+      <div class="reveal">
+        <span class="lbl sec-label">02 — Roast days</span>
+        <h2 class="sec-title">From drum to door in a day.</h2>
+        <p>We roast Monday and Thursday at first light, pack the same afternoon and deliver across the island the next morning.</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num" aria-hidden="true">01</span>
+          <div>
+            <h3>Pick your coffee</h3>
+            <p>Beans, a set or a drink. Add to cart in a couple of taps.</p>
+          </div>
+        </li>
+        <li class="step reveal" style="--d:90ms">
+          <span class="step-num" aria-hidden="true">02</span>
+          <div>
+            <h3>We roast Monday &amp; Thursday</h3>
+            <p>Order by 6 pm the night before. Roasted at first light, packed by noon.</p>
+          </div>
+        </li>
+        <li class="step reveal" style="--d:180ms">
+          <span class="step-num" aria-hidden="true">03</span>
+          <div>
+            <h3>At your door the next day</h3>
+            <p>Islandwide delivery. Free over Rs 1,500, Rs 120 below.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="how-clock reveal">
+        <div class="how-clock-l">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <div class="how-clock-val">
+            <span class="lbl">Next roast</span>
+            <span id="howClockVal">Monday, 6 am · order by Sunday, 6 pm</span>
+          </div>
+        </div>
+        <a class="btn btn-primary btn-sm" href="#menu">Order before 6 pm <span class="arw" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ STORY ═══════════════ -->
+<section class="section story" id="story">
+  <div class="wrap story-grid">
+    <figure class="story-fig reveal">
+      <img src="assets/img/story-pour-over.jpg" alt="Water poured from a copper kettle into a pour-over filter, held by hand" loading="lazy" width="900" height="1224">
+      <figcaption class="fig-cap" style="margin-top:34px">Plate 02 — Copper kettle, slow pour</figcaption>
+    </figure>
+
+    <div class="story-copy">
+      <div class="reveal">
+        <span class="lbl sec-label">03 — The idea</span>
+        <h2 class="sec-title">Coffee tastes best close to the fire that made it.</h2>
+        <p>Soley means sun in Mauritian Creole. We are a small-batch roastery in Moka, roasting twice a week before the island wakes, and getting the beans to your door while they still smell of the drum.</p>
+        <p class="story-accent">No warehouse. No long shelf life. No fuss.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar reveal">
+          <span class="pillar-num">01</span>
+          <h4>Fresh, always</h4>
+          <p>Roasted Monday and Thursday. Never more than a few days from drum to door.</p>
+        </div>
+        <div class="pillar reveal" style="--d:80ms">
+          <span class="pillar-num">02</span>
+          <h4>Island first</h4>
+          <p>Roasted in Moka for Mauritian mornings, water and weather.</p>
+        </div>
+        <div class="pillar reveal" style="--d:160ms">
+          <span class="pillar-num">03</span>
+          <h4>Plain-spoken</h4>
+          <p>We say what is in the bag. No jargon, no tasting-note theatre.</p>
+        </div>
+        <div class="pillar reveal" style="--d:240ms">
+          <span class="pillar-num">04</span>
+          <h4>Warm to everyone</h4>
+          <p>First cup or five-hundredth, there is a seat at the bar for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SOLEY CLUB ═══════════════ -->
+<section class="club" id="club">
+  <div class="club-copy reveal">
+    <span class="lbl sec-label">04 — The Soley Club</span>
+    <h2 class="sec-title">Never run out. Ninth cup on us.</h2>
+    <p>A bag every fortnight or month, 10% off every order and a free drink on your birthday. Pause or cancel whenever you like.</p>
+    <div class="club-cta">
+      <a class="btn btn-dark" href="mailto:hello@soley.mu?subject=Soley%20Club">Join the club</a>
+      <span class="club-note">From Rs 558 a bag · pause anytime</span>
+    </div>
+  </div>
+  <figure class="club-fig reveal" style="--d:120ms">
+    <img src="assets/img/bar-latte.jpg" alt="Milk poured slowly into a cup to finish a latte with leaf art" loading="lazy" width="722" height="598">
+  </figure>
+</section>
+</main>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="site-footer" id="visit">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-lockup">
+          <svg class="mark" viewBox="0 0 72 46" aria-hidden="true">
+            <line x1="6" y1="34" x2="66" y2="34" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M26.5 34a9.5 9.5 0 0 1 19 0Z" fill="var(--sun,#DDA13F)"/>
+          </svg>
+          <span class="footer-word">Soley</span>
+          <span class="footer-sub">Coffee Roasters</span>
+        </div>
+        <p class="footer-tag">Roasted at first light.</p>
+        <div class="footer-contact">
+          <a href="mailto:hello@soley.mu">hello@soley.mu</a>
+          <a href="tel:+23058048302">+230 5 804 8302</a>
+        </div>
+      </div>
+
+      <div class="f-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#menu" data-jump="beans">Beans &amp; sets</a></li>
+          <li><a href="#menu" data-jump="drinks">Drinks</a></li>
+          <li><a href="#club">Soley Club</a></li>
+          <li><a href="#menu" data-jump="set">Discovery Set</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#roastdays">Delivery &amp; returns</a></li>
+          <li><a href="#story">Brew guides</a></li>
+          <li><a href="mailto:hello@soley.mu">Contact us</a></li>
+          <li><a href="#roastdays">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col f-visit">
+        <h4>Visit the roastery</h4>
+        <p>
+          <strong>Royal Road, Moka</strong><br>
+          Mon–Fri 7 am – 5 pm<br>
+          Sat 8 am – 1 pm<br>
+          Closed Sunday
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Soley Coffee Roasters. Roasted in Moka, Mauritius.</span>
+      <span class="fb-right"><span>soley.mu</span><span>@soleycoffee</span><span>Free delivery over Rs 1,500</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════ MOBILE CART BAR ═══════════════ -->
+<div class="m-cart" id="mCart" aria-live="polite">
+  <span><b id="mCartCount">0</b> in cart · <span class="m-cart-total" id="mCartTotal">Rs 0</span></span>
+  <button class="btn btn-primary btn-sm" type="button" id="mCartBtn">View cart</button>
+</div>
+
+<!-- ═══════════════ CART DRAWER ═══════════════ -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <div class="drawer-head">
+    <h2 id="drawerTitle">Your cart <span id="drawerCount">0 items</span></h2>
+    <button class="icon-btn" type="button" id="drawerClose" aria-label="Close cart">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="drawer-progress" id="drawerProgress">
+    <div class="dp-text" id="dpText">You’re Rs 1,500 away from free delivery.</div>
+    <div class="dp-bar" aria-hidden="true"><div class="dp-fill" id="dpFill"></div></div>
+  </div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-foot" id="drawerFoot">
+    <div class="df-row"><span>Subtotal</span><span id="dfSubtotal">Rs 0</span></div>
+    <div class="df-row"><span>Delivery</span><span id="dfDelivery">Rs 120</span></div>
+    <div class="df-row df-total"><span>Total</span><span id="dfTotal">Rs 0</span></div>
+    <button class="btn btn-primary" type="button" id="toCheckout">Go to checkout <span class="arw" aria-hidden="true">→</span></button>
+    <p class="df-note">Order by 6 pm the night before. We’ll do the rest.</p>
+  </div>
+</aside>
+
+<!-- ═══════════════ CHECKOUT OVERLAY ═══════════════ -->
+<section class="checkout" id="checkout" role="dialog" aria-modal="true" aria-labelledby="coTitle" aria-hidden="true">
+  <div class="co-bar">
+    <div class="wrap">
+      <a class="brand on-light" href="#top" id="coBrand" aria-label="Soley Coffee Roasters">
+        <svg class="mark" viewBox="0 0 72 46" aria-hidden="true">
+          <line x1="6" y1="34" x2="66" y2="34" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M26.5 34a9.5 9.5 0 0 1 19 0Z" fill="var(--sun,#C85B33)"/>
+        </svg>
+        <span class="brand-txt"><span class="brand-word">Soley</span><span class="brand-sub">Coffee Roasters</span></span>
+      </a>
+      <div class="co-bar-r">
+        <span class="co-secure">Secure checkout</span>
+        <button class="link-btn" type="button" id="backToCart"><span aria-hidden="true">←</span> Back to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap co-body">
+    <form class="co-form" id="orderForm" novalidate>
+      <div class="co-head">
+        <span class="lbl sec-label">Order online</span>
+        <h2 id="coTitle">Almost morning.</h2>
+        <p class="co-sub">Order by 6 pm. We’ll do the rest. <span id="coRoastHint"></span></p>
+      </div>
+
+      <fieldset class="co-step">
+        <legend><span>01</span> Contact</legend>
+        <div class="field-grid">
+          <div class="field full">
+            <label for="fName">Full name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" placeholder="e.g. Aisha Ramgoolam" required>
+            <span class="err" data-err="fName">Please tell us who it’s for.</span>
+          </div>
+          <div class="field">
+            <label for="fPhone">Phone number</label>
+            <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+230 5 712 3456" required>
+            <span class="err" data-err="fPhone">Add a phone number so the rider can reach you.</span>
+          </div>
+          <div class="field">
+            <label for="fEmail">Email — for your receipt</label>
+            <input id="fEmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+            <span class="err" data-err="fEmail">That email doesn’t look right.</span>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="co-step">
+        <legend><span>02</span> Delivery</legend>
+        <div class="choice-grid">
+          <label class="choice">
+            <input type="radio" name="method" value="delivery" checked>
+            <span class="rc">
+              <span class="rc-dot" aria-hidden="true"></span>
+              <span class="rc-main">
+                <span class="rc-title">Standard delivery</span>
+                <span class="rc-sub">Roasted the day before. At your door Tuesday or Friday morning.</span>
+              </span>
+              <span class="rc-price js-ship-fee">Rs 120</span>
+            </span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="method" value="pickup">
+            <span class="rc">
+              <span class="rc-dot" aria-hidden="true"></span>
+              <span class="rc-main">
+                <span class="rc-title">Pick up at the roastery, Moka</span>
+                <span class="rc-sub">Ready from 8 am on roast day · Royal Road, Moka</span>
+              </span>
+              <span class="rc-price">Free</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="sub-fields" id="addrBlock">
+          <div class="field-grid">
+            <div class="field full">
+              <label for="fAddress">Delivery address</label>
+              <input id="fAddress" name="address" type="text" autocomplete="street-address" placeholder="House, street, locality" required>
+              <span class="err" data-err="fAddress">Where should we bring it?</span>
+            </div>
+            <div class="field full">
+              <label for="fRegion">Region</label>
+              <select id="fRegion" name="region" required>
+                <option value="Moka" selected>Moka</option>
+                <option value="Port Louis">Port Louis</option>
+                <option value="Plaines Wilhems">Plaines Wilhems</option>
+                <option value="Rivière du Rempart">Rivière du Rempart</option>
+                <option value="Pamplemousses">Pamplemousses</option>
+                <option value="Flacq">Flacq</option>
+                <option value="Grand Port">Grand Port</option>
+                <option value="Savanne">Savanne</option>
+                <option value="Rivière Noire">Rivière Noire</option>
+              </select>
+              <span class="err" data-err="fRegion">Pick a region.</span>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="co-step">
+        <legend><span>03</span> Payment</legend>
+        <div class="choice-grid three">
+          <label class="choice">
+            <input type="radio" name="payment" value="Juice" checked>
+            <span class="rc">
+              <span class="rc-dot" aria-hidden="true"></span>
+              <span class="rc-main">
+                <span class="rc-title">Juice</span>
+                <span class="rc-sub">Pay by Juice app</span>
+              </span>
+            </span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="payment" value="MCB">
+            <span class="rc">
+              <span class="rc-dot" aria-hidden="true"></span>
+              <span class="rc-main">
+                <span class="rc-title">MCB</span>
+                <span class="rc-sub">Card or online banking</span>
+              </span>
+            </span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="payment" value="Cash">
+            <span class="rc">
+              <span class="rc-dot" aria-hidden="true"></span>
+              <span class="rc-main">
+                <span class="rc-title">Cash on delivery</span>
+                <span class="rc-sub">Pay our rider on arrival</span>
+              </span>
+            </span>
+          </label>
+        </div>
+        <p class="co-help">Payments are encrypted and processed in Mauritius. We never store card details. Need a hand? Call or WhatsApp <a href="tel:+23058048302">+230 5 804 8302</a>, Mon–Sat 7 am–5 pm.</p>
+      </fieldset>
+    </form>
+
+    <aside class="co-summary" aria-label="Your order">
+      <div class="co-sum-top">
+        <span class="lbl">Your order</span>
+        <span id="coCount">0 items</span>
+      </div>
+      <div id="coItems"></div>
+      <div class="co-totals">
+        <div class="ct-row"><span>Subtotal</span><span id="coSubtotal">Rs 0</span></div>
+        <div class="ct-row"><span>Delivery</span><span id="coDelivery">Rs 120</span></div>
+        <div class="ct-ship-note" id="coShipNote"></div>
+        <div class="ct-row grand"><span>Total</span><span id="coTotal">Rs 0</span></div>
+      </div>
+      <div class="promo">
+        <label for="promoInput">Promo code</label>
+        <div class="promo-row">
+          <input id="promoInput" type="text" placeholder="Enter code" autocomplete="off">
+          <button type="button" id="promoApply">Apply</button>
+        </div>
+        <div class="promo-msg" id="promoMsg" aria-live="polite"></div>
+      </div>
+      <button class="btn btn-primary btn-place" type="submit" form="orderForm" id="placeOrderBtn">Place order · Rs 0</button>
+      <ul class="trust">
+        <li>Roasted the day before delivery</li>
+        <li>Free delivery over Rs 1,500</li>
+        <li>Swap it if you don’t love it</li>
+      </ul>
+      <p class="co-foot-note">Secure checkout · Juice, MCB or cash on delivery. Need a hand? Call or WhatsApp +230 5 804 8302, Mon–Sat 7 am–5 pm.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ═══════════════ ORDER CONFIRMED ═══════════════ -->
+<section class="confirm" id="confirm" role="dialog" aria-modal="true" aria-labelledby="cfTitle" aria-hidden="true">
+  <div class="co-bar">
+    <div class="wrap">
+      <span class="brand">
+        <svg class="mark" viewBox="0 0 72 46" aria-hidden="true">
+          <line x1="6" y1="34" x2="66" y2="34" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M26.5 34a9.5 9.5 0 0 1 19 0Z" fill="var(--sun,#DDA13F)"/>
+        </svg>
+        <span class="brand-txt"><span class="brand-word">Soley</span><span class="brand-sub">Coffee Roasters</span></span>
+      </span>
+      <div class="co-bar-r">
+        <span class="co-secure" id="cfOrderNo">Order #SL-2048 · Confirmed</span>
+        <button class="link-btn" type="button" id="cfCloseTop">Back to the coffee</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap cf-body">
+    <div class="cf-head">
+      <span class="lbl" id="cfStatus">Order #SL-2048 · Confirmed</span>
+      <h2 id="cfTitle">See you Tuesday.</h2>
+      <p class="cf-accent" id="cfAccent">Roasted Monday. At your door Tuesday.</p>
+      <p class="cf-sub" id="cfSub"></p>
+    </div>
+
+    <div class="cf-steps" id="cfSteps"></div>
+
+    <div class="cf-grid">
+      <div class="cf-panel">
+        <span class="lbl" id="cfDeliverLabel">Delivering to</span>
+        <div class="cf-name" id="cfName">—</div>
+        <div class="cf-lines" id="cfLines"></div>
+        <p class="print-hint">Keep this page — or print it — until your order lands.</p>
+      </div>
+      <div class="cf-panel receipt">
+        <span class="lbl">Your order</span>
+        <div id="cfItems"></div>
+        <div class="co-totals">
+          <div class="ct-row"><span>Subtotal</span><span id="cfSubtotal">Rs 0</span></div>
+          <div class="ct-row"><span>Delivery</span><span id="cfDelivery">Rs 0</span></div>
+          <div class="ct-row grand"><span id="cfTotalLabel">Total paid</span><span id="cfTotal">Rs 0</span></div>
+        </div>
+        <div class="cf-payline"><span id="cfPayMethod">Paid with Juice</span><b id="cfPayState">Payment received</b></div>
+      </div>
+    </div>
+
+    <div class="cf-actions">
+      <button class="btn btn-primary" type="button" id="cfBack">Back to the coffee <span class="arw" aria-hidden="true">→</span></button>
+      <span class="cf-tag">Tag <b>@soleycoffee</b> when it lands.</span>
+    </div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
