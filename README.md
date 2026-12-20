@@ -36,9 +36,10 @@ python3 -m http.server 8000
 
 ## Hosting
 
-- **Source code:** GitHub — <https://github.com/zydprzwnvh-cell/soley-coffee-website> (branch `main`; the repository root is this folder, minus `Previews/`).
-- **Live site:** **<https://soley-coffee-website.pages.dev>** — published with Cloudflare Pages (project `soley-coffee-website`).
-- **How it publishes:** direct upload of the tracked files with Wrangler (`wrangler pages deploy`), no build step. Pushing to GitHub alone does not deploy yet — the project is not linked to GitHub inside Cloudflare, so publishing an update is a manual upload step.
+- **Primary live site:** **<https://soley-coffee-website.pages.dev>** — Cloudflare Pages (project `soley-coffee-website`), published by direct upload (no build step). Pushing to GitHub does not update this address by itself.
+- **Backup live site (auto-updates):** **<https://zydprzwnvh-cell.github.io/soley-coffee-website/>** — GitHub Pages from this repository's `main` branch. Every push to `main` publishes here automatically in about a minute.
+- **Source code:** GitHub — <https://github.com/zydprzwnvh-cell/soley-coffee-website> (branch `main`; repository root is this folder, minus `Previews/`).
+- Two addresses, two different networks, same site — if one is blocked on an office or college wifi, the other should still open.
 - **Orders are simulated** and nothing is stored on a server (see above).
 
 ## Credits
